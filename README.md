@@ -6,6 +6,7 @@ Maintained by [Alex Abrashkin / OkiApps](https://okiapps.com/) alongside the iPh
 
 ## Free Browser Tools (Zero Tracking, 100% Client-Side)
 
+- **45 Regional & Global Land Area Converters (Interactive Pairs):** https://land-area.okiapps.com/convert/
 - **Free 51-Unit Land Area Converter:** https://land-area.okiapps.com/land-area-converter/
 - **Free Fence Length, Posts & Plot Area Calculator:** https://land-area.okiapps.com/fence-calculator/
 - **WGS84 Land Area Accuracy & Regional Units Guide:** https://land-area.okiapps.com/guides/wgs84-land-area-accuracy/
@@ -101,6 +102,7 @@ Computing polygon area directly on the **WGS84 reference ellipsoid** via **Karne
 
 Открытый справочник **51 единицы площади земли** (`7` глобальных + `44` региональных, включая сотку, ар, гектар, акр, тайскую триаду `Рай–Нган–Таранг Ва`, 4 вида бразильского `Alqueire`, 5 видов индийской `Bigha`, вьетнамские `Sào/Mẫu`, египетский `Феддан–Кират–Сахм`, японский `Цубо`, китайский `Му` и тайваньский `Фэнь`) с точными коэффициентами к `1 м²` и разбором геодезии **WGS84 (алгоритм Карни)**.
 
+- **45 интерактивных пар конвертеров единиц площади (EN):** https://land-area.okiapps.com/convert/
 - **Бесплатный онлайн-конвертер 51 единицы площади:** https://land-area.okiapps.com/ru/land-area-converter/
 - **Бесплатный калькулятор длины забора, столбов и площади участка:** https://land-area.okiapps.com/ru/fence-calculator/
 - **Руководство по точности WGS84 и региональным единицам:** https://land-area.okiapps.com/ru/guides/wgs84-land-area-accuracy/
