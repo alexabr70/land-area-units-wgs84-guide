@@ -1,8 +1,10 @@
+🌐 **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [繁體中文](README.zh-TW.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Nederlands](README.nl.md) · [Português (BR)](README.pt-BR.md)
+
 # Land Area Units (51 Global & Regional) & WGS84 Geodesy Reference
 
 An open, canonical reference dataset (`land-area-units-51.csv`) of **51 land area units** (7 global + 44 regional) anchored to exact square meters (`m²`), plus engineering notes on **WGS84 ellipsoidal area calculation (Karney 2013)** and common regional unit conversion traps.
 
-Maintained by [Alex Abrashkin / OkiApps](https://okiapps.com/) alongside the iPhone app **[Land Area & Distance: GPS Map](https://land-area.okiapps.com/)** ([App Store](https://apps.apple.com/app/id6845757316)).
+Maintained by [Alex Abrashkin / OkiApps](https://okiapps.com/) alongside the iPhone app **[Land Area & Distance: GPS Map](https://land-area.okiapps.com/)** ([App Store](https://apps.apple.com/app/id6845757316?pt=128875023&ct=github-landarea-en&mt=8)).
 
 ## Free Browser Tools (Zero Tracking, 100% Client-Side)
 
@@ -106,7 +108,7 @@ Computing polygon area directly on the **WGS84 reference ellipsoid** via **Karne
 - **Бесплатный онлайн-конвертер 51 единицы площади:** https://land-area.okiapps.com/ru/land-area-converter/
 - **Бесплатный калькулятор длины забора, столбов и площади участка:** https://land-area.okiapps.com/ru/fence-calculator/
 - **Руководство по точности WGS84 и региональным единицам:** https://land-area.okiapps.com/ru/guides/wgs84-land-area-accuracy/
-- **Приложение для iPhone (App Store):** https://apps.apple.com/app/id6845757316
+- **Приложение для iPhone (App Store):** https://apps.apple.com/app/id6845757316?pt=128875023&ct=github-landarea-ru&mt=8
 
 ---
 
